@@ -1,0 +1,376 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+.loader {
+    position: relative;
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    height: 100vh;
+    flex-direction: column;
+
+
+
+
+}
+
+.loadercont {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    position: relative;
+    align-items: center;
+
+}
+
+nav {
+    height: 18vh;
+    width: 100%;
+    position: absolute;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 10vw;
+
+
+
+    z-index: 11;
+}
+
+nav h1 {
+    color: white;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 7vw;
+}
+
+nav ul li {
+    list-style: none;
+    color: white;
+}
+
+
+
+.loader .yellow1 {
+    height: 100%;
+    width: 100%;
+    background-color: yellow;
+    position: absolute;
+    z-index: 9;
+}
+
+.loader h5 {
+    position: relative;
+    font-weight: 100;
+    line-height: 8vh;
+    letter-spacing: .2px;
+    color: white;
+    font-size: 4rem;
+
+    text-align: center;
+
+
+    z-index: 11;
+
+
+}
+
+/* .page1{
+    widt
+    height: 100vh;
+    background-color: blue;
+
+    color: rgb(179, 191, 245); */
+/* } */
+video {
+    height: 100%;
+    width: 100%;
+    z-index: 9;
+    position: absolute;
+    z-index: 10;
+    top: 0;
+}
+
+.page1 {
+    height: 100vh;
+    width: 100%;
+    background-color: yellow;
+
+
+}
+
+.page1 .nav {
+    position: fixed;
+    z-index: 10;
+}
+
+.page1 h5,
+.page1 h5 em {
+
+    position: relative;
+    font-weight: 100;
+    line-height: 8vh;
+    color: rgba(0, 0, 0, 0.48);
+    letter-spacing: .2px;
+
+
+    font-size: 4rem;
+
+    text-align: center;
+
+
+
+}
+
+.cont {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    position: relative;
+    align-items: center;
+
+}
+
+.page1 * {
+    /* transition: color .2s ease-out ; */
+    color: black;
+}
+
+    .fa-xmark {
+        font-size: 1.8rem;
+        font-weight: 100;
+    }
+
+    .page2 {
+        min-height: 100vh;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        gap: 0;
+        padding: 5vh 0;
+        background-color: #111;
+    }
+
+    .scrollcont {
+        position: absolute;
+        top: 50%;
+        z-index: 5;
+        display: flex;
+        width: 100%;
+        overflow: hidden;
+        white-space: nowrap;
+        background-color: #f4ed36;
+        transform: translateY(-50%);
+    }
+
+    .scrolldivs {
+        display: inline-flex;
+        flex: 0 0 auto;
+        gap: 1.5rem;
+        margin: 0;
+        white-space: nowrap;
+    }
+
+    .page2 h1,
+    .page2 p {
+        width: fit-content;
+        color: white;
+    }
+
+    .page2 .scrollcont .scrolldivs p {
+        display: inline-block;
+    }
+
+    .conts {
+        position: relative;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        width: 100%;
+        height: 20vh;
+        min-height: 150px;
+    }
+
+    .page2 h1 {
+        position: relative;
+        z-index: 6;
+        width: fit-content;
+        height: fit-content;
+        font-size: clamp(4rem, 12vw, 8rem);
+        line-height: 1;
+        text-transform: lowercase;
+        mix-blend-mode: difference;
+    }
+
+    .page2 p {
+        margin-right: 10px;
+        color: #111;
+        font-size: clamp(1.25rem, 3vw, 2rem);
+        font-weight: 700;
+    }
+
+    .blur {
+        display: none;
+    }
+
+    @media (max-width: 600px) {
+        .conts {
+            height: 18vh;
+        }
+
+        .scrollcont {
+            padding: 0.6rem 0;
+        }
+    }
+
+body {
+    overflow-x: hidden;
+    background: #f4ed36;
+    color: #111;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+nav {
+    height: 96px;
+    padding: 0 7vw;
+}
+
+nav h1 {
+    font-size: 1.15rem;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+}
+
+nav ul {
+    gap: clamp(1rem, 3vw, 3.5rem);
+}
+
+nav ul li {
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    transition: opacity 180ms ease, transform 180ms ease;
+}
+
+nav ul li:hover {
+    opacity: 0.65;
+    transform: translateY(-2px);
+}
+
+.fa-xmark {
+    font-size: 1.35rem;
+}
+
+.loader h5,
+.page1 h5,
+.page1 h5 em {
+    font-size: clamp(2rem, 5vw, 4.25rem);
+    line-height: 1.08;
+    letter-spacing: -0.045em;
+}
+
+.loader h5 {
+    padding: 0 5vw;
+}
+
+.page1 {
+    background: #f4ed36;
+}
+
+.page1 .nav {
+    background: linear-gradient(to bottom, rgba(244, 237, 54, 0.92), rgba(244, 237, 54, 0));
+}
+
+.page1 h5,
+.page1 h5 em {
+    color: #171710;
+}
+
+.page1 h5 em {
+    font-style: normal;
+    opacity: 0.55;
+}
+
+video {
+    object-fit: cover;
+}
+
+.page2 {
+    padding: 8vh 0;
+    background: #11110f;
+}
+
+.conts {
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.conts:last-child {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.page2 h1 {
+    font-weight: 900;
+    letter-spacing: -0.08em;
+}
+
+.page2 p {
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.scrollcont {
+    padding: 0.75rem 0;
+    background: #f4ed36;
+}
+
+@media (max-width: 600px) {
+    nav {
+        height: 76px;
+        padding: 0 6vw;
+    }
+
+    nav ul {
+        gap: 0.7rem;
+    }
+
+    nav ul li {
+        font-size: 0.58rem;
+        letter-spacing: 0.02em;
+    }
+
+    .loader h5,
+    .page1 h5,
+    .page1 h5 em {
+        font-size: clamp(1.7rem, 7vw, 2.5rem);
+        line-height: 1.15;
+    }
+
+    .page2 {
+        padding: 5vh 0;
+    }
+
+    .conts {
+        min-height: 125px;
+    }
+}
